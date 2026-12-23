@@ -16,9 +16,6 @@
 
 # The Greenholt Phish — מדריך חקירה (SOC Level 1)
 
-מדריך שלב-אחר-שלב (ללא ספוילרים) לחקירת הודעת פישינג בחדר **The Greenholt Phish** ב-TryHackMe.  
-המדריך מתמקד בפעולות החקירה בפועל וברמזים שיובילו למציאת כל ממצא (Artifact) מתוך הכותר, קוד המקור, תשתיות ה-DNS והקובץ המצורף.
-
 ## פרטי החדר
 * **שם החדר:** The Greenholt Phish
 * **מסלול:** SOC Level 1
@@ -27,13 +24,15 @@
 * **כלים נדרשים:** Thunderbird Mail, טרמינל (`dig`, `whois`, `sha256sum`), דפדפן (IPinfo / MXToolbox / VirusTotal)
 
 ---
-
 ## שלב 0: הכנת סביבת העבודה
-1. הפעל את מכונת המעבדה (`Start Lab Machine`) והמתן לטעינת המסך המפוצל.
-2. גש לשולחן העבודה ופתח את הקובץ `challenge.eml` באמצעות **Thunderbird Mail** (קליק ימני → `Open With Other Application` → `Thunderbird Mail`).
-3. סקור את גוף ההודעה וזהה נורות אזהרה ראשוניות: פנייה כללית לכתובת מייל במקום לשם פרטי, בקשה/טענה להעברה בנקאית וקובץ מצורף לא צפוי.
+1. הפעלתי את מכונת המעבדה (`Start Lab Machine`) והמתנתי לטעינת המסך המפוצל.
+2. ניגשתי לשולחן העבודה ופתחתי את הקובץ `challenge.eml` באמצעות **Thunderbird Mail** (קליק ימני → `Open With Other Application` → `Thunderbird Mail`).
+3. סקרתי את גוף ההודעה וזיהיתי נורות אזהרה ראשוניות: פנייה כללית לכתובת מייל במקום לשם פרטי, בקשה/טענה להעברה בנקאית וקובץ מצורף לא צפוי..
 
-![פתיחת challenge.eml ב-Thunderbird](./images/01-thunderbird-email.png)
+
+<img width="1817" height="807" alt="image" src="https://github.com/user-attachments/assets/89649f9f-57d2-4630-9a3d-ff7d8e8a18f4" />
+<img width="1868" height="741" alt="image" src="https://github.com/user-attachments/assets/4107f5c4-88e6-4284-a9ef-cda2466bff2d" />
+
 
 ---
 
