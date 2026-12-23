@@ -44,8 +44,11 @@
 <img width="947" height="801" alt="image" src="https://github.com/user-attachments/assets/aef01d0a-0ca2-4be8-8efb-2a361a8cae03" />
 
 2. גללתי מטה מתחת לבלוק הטקסט הארוך `X-YMailISG` עד שהגעתי אל כותרי ה-`Received:`.
+<img width="930" height="682" alt="image" src="https://github.com/user-attachments/assets/22502feb-0d2d-4af1-ae45-8015294cfaaa" />
+
 3. קראתי את שרשרת הכותרים מלמטה למעלה (בגלל שכל שרת מוסיף כותר מעל הקודם), ואיתרתי את כתובת ה-IP המקורית המופיעה בכותר ה-`Received` **התחתון ביותר** בתוך סוגריים מרובעים `[ ]`.
 4. חילצתי את כתובת ה-IP המקורית שמצאתי: `192.119.71.157`.
+<img width="976" height="722" alt="image" src="https://github.com/user-attachments/assets/2e25b3db-2f06-4543-94be-f4b1eb522c45" />
 
 
 
