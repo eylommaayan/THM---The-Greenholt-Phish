@@ -124,17 +124,8 @@ sha256sum Desktop/SWT_#09674321____PDF__.CAB
 
 <img width="1845" height="568" alt="image" src="https://github.com/user-attachments/assets/c61733b6-32c6-4291-9dad-7724ab58deb3" />
 
-### שאלה 11: גודל הקובץ המצור
+<img width="1137" height="390" alt="image" src="https://github.com/user-attachments/assets/7c6ee072-f68d-4f99-8f62-0690609dd2db" />
 
-* **מה עושים:** מעתיקים את ה-SHA256 Hash ומחפשים אותו ב-**VirusTotal** (חיפוש לפי Hash בודק את הקובץ מבלי להעלות אותו). עוברים ללשונית **Details**.
-* **רמז:** בדוק את השדה `Size` בראש הדף. הזן את הגודל המדויק כולל יחידת המידה (`NUM KB`, עם רווח לפני `KB`).
-
-### שאלה 12: סוג הקובץ האמיתי (Actual File Extension / Type)
-
-* **מה עושים:** באותה לשונית **Details**, גוללים לאזור `Basic properties`.
-* **רמז:** בדוק את השורה `File type` כדי לראות מהו סוג הקובץ האמיתי לפי תוכנו. שים לב שהוא שונה מהסיומת המטעה שהתוקף הדביק לקובץ — מדובר בפורמט ארכיון נפוץ בן 3 אותיות.
-
----
 
 ## סיכום ומסקנות החקירה
 
@@ -146,11 +137,3 @@ sha256sum Desktop/SWT_#09674321____PDF__.CAB
 
 ```
 
----
-
-### איך לעבוד עם התמונות ב-Git:
-1. צור תיקייה בשם `images` באותה תיקייה של ה-`README.md`.
-2. בכל שלב שאתה מסיים, צלם מסך ושמור אותו תחת השם המדויק שמופיע בקוד (למשל `01-thunderbird-email.png`, `02-email-headers.png` וכו').
-3. דחוף ל-Git (`git add . && git commit -m "Add Greenholt Phish walkthrough" && git push`), וכל התמונות יופיעו אוטומטית ברצף המדויק בתוך ה-README.
-
-```
