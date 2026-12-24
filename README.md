@@ -78,14 +78,18 @@
 
 את הדומיין לבדיקה מאתרים בחלק העליון של קוד המקור תחת הכותר `Return-Path`.
 
-### שאלה 7: רשומת SPF המלאה
-* **מה עושים:** פותחים טרמינל במכונת המעבדה ומריצים שאילתת DNS (או בודקים ב-MXToolbox):
-  ```bash
-  dig txt <Return-Path-Domain>
+שאלה 7: רשומת SPF המלאה (בדיקת השרתים המורשים לשליחה)
 
+בשלב זה בדקתי את רשומת ה-SPF (Sender Policy Framework) של דומיין השולח (mutawamarine.com) באמצעות האתר MXToolbox, כדי לבדוק אילו שרתים מורשים לשלוח מיילים בשם הדומיין ולהשוות אותם מול כתובת ה-IP המקורית שמצאתי קודם (192.119.71.157, השייכת ל-HostPapa / Hostwinds).
 
+פתחתי את הכלי SuperTool באתר MXToolbox, לחצתי על החץ הקטן לצד כפתור ה-MX Lookup, בחרתי באפשרות SPF Record Lookup והרצתי את הבדיקה על הדומיין mutawamarine.com.
+<img width="1277" height="643" alt="image" src="https://github.com/user-attachments/assets/bccc8950-5f5e-4c2d-9c37-4cdfc84f7ec5" />
 
-* **רמז:** בחלק `ANSWER SECTION`, חפש את הרשומה שמתחילה ב-`v=spf1` ומסתיימת במנגנון `-all`. העתק אותה במלואה ללא מירכאות, והשווה האם ספק האחסון שמצאת בשאלה 6 מורשה לשלוח דוא"ל מטעם הדומיין.
+קיבלתי את רשומת ה-SPF המלאה של הדומיין:
+v=spf1 include:spf.protection.outlook.com -all
+
+מתוך התוצאה הבנתי כי לפי מדיניות הדומיין, רק שרתים של מיקרוסופט (spf.protection.outlook.com) מורשים לשלוח מיילים מטעם mutawamarine.com, וכל שרת אחר אמור להיכשל (-all). העובדה שהמייל נשלח משרת אחסון חיצוני (HostPapa / Hostwinds) איששה שמדובר בזיוף (Spoofing) ובניסיון פישינג
+
 
 ### שאלה 8: רשומת DMARC המלאה
 
