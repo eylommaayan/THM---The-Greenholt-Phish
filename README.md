@@ -65,9 +65,6 @@
 
 ---
 
- אעיתק את  ip של המקור
- 
- <img width="1678" height="816" alt="image" src="https://github.com/user-attachments/assets/535523be-b73a-4cb9-9dea-69aeab8e3e6c" />
 
 העתקתי את Ip לאתר whois
 <img width="1075" height="837" alt="image" src="https://github.com/user-attachments/assets/b88b9318-3fc1-4d76-9ce8-906f63d4bd5f" />
