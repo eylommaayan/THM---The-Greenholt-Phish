@@ -1,6 +1,7 @@
 # THM---The-Greenholt-Phish
 חדר אתגר זה (Challenge Room) מרכז את כלל המיומנויות והכלים שנלמדו במודול ניתוח הפישינג של מסלול SOC Level 1.
 
+<img width="1893" height="523" alt="image" src="https://github.com/user-attachments/assets/752b7686-6a7c-42a5-a1bc-8c7e7cc337e1" />
 
 ## פרטי החדר
 * **שם החדר:** The Greenholt Phish
@@ -8,6 +9,7 @@
 * **מודול:** Phishing Analysis
 * **רמת קושי:** Easy
 * **כלים נדרשים:** Thunderbird Mail, טרמינל (`dig`, `whois`, `sha256sum`), דפדפן (IPinfo / MXToolbox / VirusTotal)
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/3387aa08-9f19-46aa-b4fa-97ff12e076fa" />
 
 ---
 ## שלב 0: הכנת סביבת העבודה
