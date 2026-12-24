@@ -88,20 +88,18 @@ v=spf1 include:spf.protection.outlook.com -all
 מתוך התוצאה הבנתי כי לפי מדיניות הדומיין, רק שרתים של מיקרוסופט (spf.protection.outlook.com) מורשים לשלוח מיילים מטעם mutawamarine.com, וכל שרת אחר אמור להיכשל (-all). העובדה שהמייל נשלח משרת אחסון חיצוני (HostPapa / Hostwinds) איששה שמדובר בזיוף (Spoofing) ובניסיון פישינג
 
 
-### שאלה 8: רשומת DMARC המלאה
 
-* **מה עושים:** מריצים שאילתת DNS על תת-הדומיין `_dmarc` (או בודקים ב-MXToolbox):
-```bash
-dig txt _dmarc.<Return-Path-Domain>
+שאלה 8: רשומת DMARC המלאה (בדיקת מדיניות הטיפול בהודעות שנכשלות באימות)
 
-```
+בשלב זה בדקתי את רשומת ה-DMARC (Domain-based Message Authentication, Reporting & Conformance) של דומיין השולח (mutawamarine.com) באמצעות האתר MXToolbox, כדי להבין איזו הנחיה הדומיין נותן לשרתי דואר מקבלים במקרה שהודעה נכשלת באימות SPF או DKIM.
 
+באותו עמוד של SuperTool באתר MXToolbox, לחצתי על הטאב DMARC בסרגל העליון (או בחץ הקטן ליד כפתור החיפוש ובחרתי DMARC Lookup) והרצתי את הבדיקה על הדומיין mutawamarine.com.
 
-* **רמז:** העתק את הרשומה המלאה המתחילה ב-`v=DMARC1`, כולל כל התגים והנקודה-פסיק (`;`) שביניהם. שים לב לתג `p=` שקובע כיצד לטפל בהודעות שנכשלו באימות.
+קיבלתי את רשומת ה-DMARC המלאה של הדומיין:
+v=DMARC1; p=quarantine; fo=1
 
----
-
-## שלב 4: ניתוח הקובץ המצורף וחישוב Hash
+מתוך התוצאה הבנתי את מדיניות האבטחה של הדומיין: תג p=quarantine מנחה שרתי דואר מקבלים להעביר להסגר (Quarantine / תיקיית ספאם) כל הודעה שנכשלת באימות, ותג fo=1 מורה לשלוח דוחות כישלון כאשר אחד ממנגנוני האימות (SPF או DKIM) נכשל.
+<img width="956" height="467" alt="image" src="https://github.com/user-attachments/assets/ad0277e7-ab85-4bda-b3d7-a0b193988489" />
 
 ### שאלה 9: שם הקובץ המצורף (Attachment Name)
 
